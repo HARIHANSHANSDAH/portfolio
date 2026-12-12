@@ -9,7 +9,7 @@ const ArrowDown = ({ size = 16 }: { size?: number }) => (
   </svg>
 );
 
-const roles = ["Full Stack Developer", "DevOps Engineer", "Cloud Engineer", "CI/CD Specialist", "Android Developer", "Python Developer", "AI/ML Developer"];
+const roles = ["Full Stack Developer", "Forward Deployed Engineer", "DevOps Engineer", "Cloud Engineer", "CI/CD Specialist", "Android Developer", "Python Developer", "AI/ML Developer"];
 
 export default function Hero() {
   const [roleIdx, setRoleIdx] = useState(0);
